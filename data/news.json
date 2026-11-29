@@ -1,17 +1,73 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-28T22:04:49.883Z",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T22:04:03.136Z",
   "top": [
+    {
+      "id": "gh-trending-elementalsouls-claude-bughunter",
+      "source": "github",
+      "title": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "score": 88,
+      "summary_oneline": "Claude Code用バグハンティングスキルバンドル。85スキル・16コマンド・681件の脆弱性パターンを収録。",
+      "tags": [
+        "claude-code",
+        "skills",
+        "security"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1031912724",
+      "source": "github",
+      "title": "farion1231/cc-switch",
+      "url": "https://github.com/farion1231/cc-switch",
+      "score": 87,
+      "summary_oneline": "Claude CodeやCodexなど複数AIコーディングアシスタントを統合管理できるクロスプラットフォームデスクトップツール。",
+      "tags": [
+        "claude-code",
+        "desktop-tool",
+        "developer-tools"
+      ],
+      "published_at": "2026-11-29T16:44:09Z"
+    },
+    {
+      "id": "gh-trending-cathrynlavery-diagram-design",
+      "source": "github",
+      "title": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "score": 83,
+      "summary_oneline": "Claude CodeやCursor向けに最適化した52種類の図表デザインテンプレート集（HTML+SVG、シャドウなし）。",
+      "tags": [
+        "claude-code",
+        "diagrams",
+        "developer-tools"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1136590548",
+      "source": "github",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "score": 83,
+      "summary_oneline": "Claude CodeやCodex向けエージェントハーネス最適化システム。スキル・記憶・セキュリティ機能を統合提供。",
+      "tags": [
+        "claude-code",
+        "agent-sdk",
+        "performance"
+      ],
+      "published_at": "2026-11-23T04:55:48Z"
+    },
     {
       "id": "gh-trending-google-labs-code-stitch-skills",
       "source": "github",
       "title": "google-labs-code/stitch-skills",
       "url": "https://github.com/google-labs-code/stitch-skills",
-      "score": 85,
-      "summary_oneline": "Claude Code等に対応するAIエージェント向けスキルライブラリ。Stitch MCP準拠の公開スキル集。",
+      "score": 80,
+      "summary_oneline": "Google LabsのStitch MCPサーバー向けAgentスキルライブラリ。Claude CodeやGemini CLIと互換。",
       "tags": [
-        "skills",
         "mcp",
+        "skills",
         "claude-code"
       ],
       "published_at": null
@@ -21,82 +77,12 @@
       "source": "anthropic",
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 85,
-      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationへ寄贈。スキルエコシステムの標準化を推進。",
+      "score": 76,
+      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationへ寄贈し、オープンスタンダード化を推進。",
       "tags": [
         "agent-sdk",
         "skills",
-        "anthropic"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1031912724",
-      "source": "github",
-      "title": "farion1231/cc-switch",
-      "url": "https://github.com/farion1231/cc-switch",
-      "score": 82,
-      "summary_oneline": "Claude Code・Codex・DeepSeekなど複数AIコーディングツールをまとめて管理するデスクトップアシスタント。",
-      "tags": [
-        "claude-code",
-        "desktop-app",
-        "developer-tool"
-      ],
-      "published_at": "2026-11-28T16:02:54Z"
-    },
-    {
-      "id": "gh-trending-elementalsouls-claude-bughunter",
-      "source": "github",
-      "title": "elementalsouls/Claude-BugHunter",
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "score": 80,
-      "summary_oneline": "バグ探索・レッドチーム向けClaude Codeスキルバンドル。85スキル・16スラッシュコマンドを収録。",
-      "tags": [
-        "claude-code",
-        "skills",
-        "security"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1136590548",
-      "source": "github",
-      "title": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "score": 80,
-      "summary_oneline": "Claude Code・Codex等向けエージェントハーネス最適化システム。スキル・記憶・セキュリティを統合。",
-      "tags": [
-        "claude-code",
-        "agent-sdk",
-        "performance"
-      ],
-      "published_at": "2026-11-23T04:55:48Z"
-    },
-    {
-      "id": "gh-trending-cathrynlavery-diagram-design",
-      "source": "github",
-      "title": "cathrynlavery/diagram-design",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "score": 75,
-      "summary_oneline": "Claude Code・Cursor等AI開発ツール向けの編集用ダイアグラム集。52種類のSVGを自己完結型HTMLで提供。",
-      "tags": [
-        "claude-code",
-        "diagrams",
-        "developer-tool"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
-      "source": "anthropic",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "score": 72,
-      "summary_oneline": "AnthropicがIPOに向けSECにS-1登録届出書を提出。株式公開への動きが本格化。",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "corporate"
+        "open-source"
       ],
       "published_at": null
     },
@@ -106,11 +92,11 @@
       "title": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "score": 72,
-      "summary_oneline": "AIコーディング向けエージェントスキルフレームワーク。実用的なソフトウェア開発手法も提供。",
+      "summary_oneline": "エージェント型スキルフレームワークと実践的なソフトウェア開発手法を組み合わせたツールキット。",
       "tags": [
         "skills",
         "agent-sdk",
-        "developer-tool"
+        "developer-tools"
       ],
       "published_at": null
     },
@@ -119,26 +105,12 @@
       "source": "github",
       "title": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
-      "score": 72,
-      "summary_oneline": "Reddit・X・HN・Polymarket等を横断調査して任意トピックを要約するAIエージェントスキル。",
+      "score": 71,
+      "summary_oneline": "Reddit・X・YouTube・HN・Polymarketなど複数ソースを横断調査してまとめるAIエージェントスキル。",
       "tags": [
         "skills",
-        "research-agent",
-        "mcp"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "score": 70,
-      "summary_oneline": "AnthropicのIPOが完了。引受オプションの全行使を含む追加株式発行・私募も成立。",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "corporate"
+        "research",
+        "agent-sdk"
       ],
       "published_at": null
     },
@@ -147,110 +119,12 @@
       "source": "anthropic",
       "title": "2026 Usage Policy update",
       "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "score": 70,
-      "summary_oneline": "Anthropicが2026年の利用ポリシーを更新。Claude利用者・開発者向けに重要なポリシー変更。",
+      "score": 65,
+      "summary_oneline": "Anthropicが2026年版の利用ポリシーを更新。サービス利用規約の最新変更内容を公開。",
       "tags": [
         "anthropic",
         "policy",
-        "usage-policy"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-prices-initial-public-offering",
-      "source": "anthropic",
-      "title": "Anthropic prices initial public offering",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "score": 68,
-      "summary_oneline": "AnthropicがIPO株価を設定。上場価格が正式に決定された。",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "corporate"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-strengthening-our-defenses-against-distillation-attacks",
-      "source": "anthropic",
-      "title": "Strengthening our defenses against distillation attacks",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "score": 65,
-      "summary_oneline": "Anthropicがモデル蒸留攻撃への防衛策を強化。モデル知識の不正抽出に対する技術的対策を公開。",
-      "tags": [
-        "anthropic",
-        "security",
-        "ai-safety"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-launches-roadshow-for-proposed-initial-public-offe",
-      "source": "anthropic",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "score": 62,
-      "summary_oneline": "AnthropicがIPOに向けてロードショーを開始。機関投資家向け説明活動が本格化。",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "corporate"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-invests-100-million-to-train-10-000-engineers-and-",
-      "source": "anthropic",
-      "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
-      "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "score": 62,
-      "summary_oneline": "AnthropicがClaude Frontier Academyを設立し1億ドル投資。1万人のエンジニアをAI人材として育成予定。",
-      "tags": [
-        "anthropic",
-        "education",
-        "enterprise"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-firecrawl-firecrawl",
-      "source": "github",
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "score": 62,
-      "summary_oneline": "AIエージェントを高性能化する知識インフラ。550以上のデータプロバイダを1つのAPIで統合。",
-      "tags": [
-        "agent-sdk",
-        "data-infrastructure",
-        "mcp"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-introducing-the-anthropic-cyber-mission",
-      "source": "anthropic",
-      "title": "Introducing the Anthropic Cyber Mission",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "score": 60,
-      "summary_oneline": "AnthropicがAIによるサイバーセキュリティ強化を目指すCyber Missionを発表。",
-      "tags": [
-        "anthropic",
-        "security",
-        "ai-safety"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-investing-in-the-public-benefitwe-re-committing-a-portion-of",
-      "source": "anthropic",
-      "title": "Investing in the public benefit",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "score": 60,
-      "summary_oneline": "AnthropicがPBC株式の一部をAnthropic Public Benefit Fundへ拠出。成長に伴い持分が増加する構造。",
-      "tags": [
-        "anthropic",
-        "corporate",
-        "public-benefit"
+        "updates"
       ],
       "published_at": null
     },
@@ -259,12 +133,82 @@
       "source": "github",
       "title": "HKUDS/CLI-Anything",
       "url": "https://github.com/HKUDS/CLI-Anything",
-      "score": 60,
-      "summary_oneline": "あらゆるCLIソフトウェアをエージェントネイティブ化するフレームワーク。CLI-Hubも公開。",
+      "score": 65,
+      "summary_oneline": "あらゆるCLIツールをエージェントネイティブ対応にするフレームワーク「CLI-Anything」。",
+      "tags": [
+        "cli",
+        "agent-sdk",
+        "developer-tools"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-firecrawl-firecrawl",
+      "source": "github",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "score": 65,
+      "summary_oneline": "550以上のデータプロバイダーへ単一APIでアクセスできるエージェント向け情報収集・スクレイピング基盤。",
       "tags": [
         "agent-sdk",
-        "cli",
-        "developer-tool"
+        "data-collection",
+        "mcp"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1266797999",
+      "source": "github",
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "score": 65,
+      "summary_oneline": "「最も怠惰なシニアエンジニア」流の思考でAIエージェントに最小限のコードを書かせるためのツール。",
+      "tags": [
+        "agent-sdk",
+        "developer-tools",
+        "ai"
+      ],
+      "published_at": "2026-11-22T02:31:58Z"
+    },
+    {
+      "id": "gh-topic-1209966933",
+      "source": "github",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 63,
+      "summary_oneline": "エージェントを活用してアプリの挙動からネイティブバイナリまでリバースエンジニアリングできるツール。",
+      "tags": [
+        "agent-sdk",
+        "reverse-engineering",
+        "security"
+      ],
+      "published_at": "2026-11-29T21:55:29Z"
+    },
+    {
+      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
+      "source": "anthropic",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "score": 62,
+      "summary_oneline": "AnthropicがSECにS-1登録届出書を提出し、IPO（新規株式公開）に向けた手続きを正式開始。",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "business"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "score": 62,
+      "summary_oneline": "AnthropicのIPOが完了。引受会社のオプション行使分を含む全株式の販売と私募増資が終了。",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "business"
       ],
       "published_at": null
     },
@@ -273,44 +217,71 @@
       "source": "github",
       "title": "mjmirza/app-store-compliance",
       "url": "https://github.com/mjmirza/app-store-compliance",
-      "score": 60,
-      "summary_oneline": "App Store・Google Playの審査拒否を防ぐプレイブック。AIコーディングエージェント向けスキル付き。",
+      "score": 61,
+      "summary_oneline": "App Store・Google Play審査対応プレイブック。128件の却下パターンとAIコーディングエージェント向けスキルを収録。",
       "tags": [
         "skills",
-        "mobile-dev",
+        "mobile",
         "compliance"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-193215554",
+      "source": "github",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 60,
+      "summary_oneline": "ネイティブAI機能を持つオープンソースのワークフロー自動化プラットフォーム（400以上のインテグレーション対応）。",
+      "tags": [
+        "workflow-automation",
+        "ai",
+        "open-source"
+      ],
+      "published_at": "2026-11-29T21:42:05Z"
+    },
+    {
+      "id": "gh-topic-626805178",
+      "source": "github",
+      "title": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "score": 60,
+      "summary_oneline": "エージェント型ワークフロー・RAGパイプラインをクラウド・VPC・自社ホストで構築できるAIプラットフォーム。",
+      "tags": [
+        "agent-sdk",
+        "rag",
+        "workflow-automation"
+      ],
+      "published_at": "2026-11-29T18:20:57Z"
+    },
+    {
+      "id": "anthropic-anthropic-invests-100-million-to-train-10-000-engineers-and-",
+      "source": "anthropic",
+      "title": "Anthropic invests $100 million to train 10,000 engineers",
+      "url": "https://www.anthropic.com/news/claude-frontier-academy",
+      "score": 60,
+      "summary_oneline": "AnthropicがClaude Frontier Academyに1億ドルを投資し、エンジニア1万人のAI人材育成を推進。",
+      "tags": [
+        "anthropic",
+        "education",
+        "enterprise"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-cursor-plugins",
+      "source": "github",
+      "title": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "score": 58,
+      "summary_oneline": "Cursorが公開したプラグイン仕様と公式プラグイン集。エディタ拡張の標準フォーマットを提供。",
+      "tags": [
+        "developer-tools",
+        "plugins",
+        "ide"
       ],
       "published_at": null
     }
   ],
-  "extras": [
-    {
-      "id": "gh-topic-1209966933",
-      "source": "github",
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "score": 60,
-      "summary_oneline": "AIエージェントを使ってアプリ挙動からネイティブバイナリまでをリバースエンジニアリングするツール。",
-      "tags": [
-        "agent-sdk",
-        "reverse-engineering",
-        "developer-tool"
-      ],
-      "published_at": "2026-11-28T21:17:49Z"
-    },
-    {
-      "id": "gh-topic-1266797999",
-      "source": "github",
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "score": 60,
-      "summary_oneline": "AIエージェントに「最も怠惰なシニア開発者」の思考を与える。コードを書かないことを最善とする手法。",
-      "tags": [
-        "agent-sdk",
-        "developer-tool",
-        "best-practices"
-      ],
-      "published_at": "2026-11-22T02:31:58Z"
-    }
-  ]
+  "extras": []
 }
