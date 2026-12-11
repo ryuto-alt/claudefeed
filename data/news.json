@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-10T22:03:12.534Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-11T22:03:08.439Z",
   "top": [
     {
       "id": "gh-trending-mksglu-context-mode",
@@ -8,11 +8,53 @@
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "score": 88,
-      "summary_oneline": "Claude CodeなどAIコーディングエージェントのコンテキストからツール出力を除外し99%削減するローカルプラグイン",
+      "summary_oneline": "ツール出力をコーディングエージェントのコンテキスト外に保つローカルプラグイン。Claude Codeほか10以上のエージェントに対応。",
       "tags": [
         "claude-code",
-        "context-window",
-        "plugin"
+        "plugin",
+        "context"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares, and closing of concurrent private placement",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "score": 85,
+      "summary_oneline": "AnthropicがIPOを完了。引受業者の追加株取得オプションを全行使し、同時私募も締結した。",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "corporate"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
+      "source": "anthropic",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "score": 83,
+      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationに寄贈。スキルエコシステムのオープン化に向けた取り組み。",
+      "tags": [
+        "skills",
+        "agent-sdk",
+        "anthropic"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-cloudflare-security-audit-skill",
+      "source": "github",
+      "title": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "score": 82,
+      "summary_oneline": "Cloudflareが公開したコーディングエージェント向けセキュリティ監査スキル。多フェーズ監査を機械可読な形式で出力。",
+      "tags": [
+        "skills",
+        "security",
+        "claude-code"
       ],
       "published_at": null
     },
@@ -21,8 +63,8 @@
       "source": "github",
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "score": 83,
-      "summary_oneline": "Claude Code他AIエージェントのハーネス最適化システム。スキル・記憶・セキュリティを統合したパフォーマンス強化ツール",
+      "score": 82,
+      "summary_oneline": "Claude CodeやCodexほか向けのエージェントハーネス最適化システム。スキル・記憶・セキュリティ機能を統合。",
       "tags": [
         "claude-code",
         "agent-sdk",
@@ -31,68 +73,26 @@
       "published_at": "2026-12-10T04:25:46Z"
     },
     {
-      "id": "gh-topic-1183888342",
+      "id": "gh-trending-kkkkhazix-khazix-skills",
       "source": "github",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
+      "title": "KKKKhazix/khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
       "score": 80,
-      "summary_oneline": "デスクトップ・モバイルでClaude Codeなどのサブスクを利用し複数AIボットを運用できるフリートマネージャー",
+      "summary_oneline": "Claude Codeと40以上のエージェント向けオープンソーススキル集。多モデル協調・ライター・分析ツールなどを収録。",
       "tags": [
-        "claude-code",
-        "automation",
-        "agent"
-      ],
-      "published_at": "2026-12-10T21:59:26Z"
-    },
-    {
-      "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
-      "source": "anthropic",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 76,
-      "summary_oneline": "AnthropicがエージェントスキルをAgentic AI Foundationへ寄贈し、オープンなスキルエコシステム形成を支援",
-      "tags": [
-        "agent-sdk",
         "skills",
+        "claude-code",
         "open-source"
       ],
       "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters' option to purchase additional shares",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "score": 72,
-      "summary_oneline": "AnthropicのIPOクロージングが完了。アンダーライターの追加株式行使オプションおよび私募も含む上場手続きが終了",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "corporate"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1266797999",
-      "source": "github",
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "score": 68,
-      "summary_oneline": "AIコーディングエージェントを「最も怠惰なシニア開発者」思考にさせ、不要なコード生成を抑制するオープンソースツール",
-      "tags": [
-        "agent",
-        "coding",
-        "optimization"
-      ],
-      "published_at": "2026-12-10T15:39:33Z"
     },
     {
       "id": "anthropic-anthropic-prices-initial-public-offering",
       "source": "anthropic",
       "title": "Anthropic prices initial public offering",
       "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "score": 65,
-      "summary_oneline": "AnthropicがIPOの公開価格を決定。上場に向けた価格設定が正式に完了した",
+      "score": 72,
+      "summary_oneline": "AnthropicがIPO価格を設定。公開株の価格が正式に確定した。",
       "tags": [
         "anthropic",
         "ipo",
@@ -101,16 +101,16 @@
       "published_at": null
     },
     {
-      "id": "anthropic-strengthening-our-defenses-against-distillation-attacks",
-      "source": "anthropic",
-      "title": "Strengthening our defenses against distillation attacks",
-      "url": "https://www.anthropic.com/news/distillation-defenses",
-      "score": 63,
-      "summary_oneline": "Anthropicがモデルの知識蒸留攻撃への防御技術を強化したと発表",
+      "id": "gh-trending-forcedotcom-sf-skills",
+      "source": "github",
+      "title": "forcedotcom/sf-skills",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "score": 70,
+      "summary_oneline": "SalesforceがAgentforceおよびClaude Codeほか全AIツール向けのエージェントスキルコレクションを公開。",
       "tags": [
-        "anthropic",
-        "security",
-        "ai-safety"
+        "skills",
+        "salesforce",
+        "agent-sdk"
       ],
       "published_at": null
     },
@@ -119,8 +119,8 @@
       "source": "anthropic",
       "title": "Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap",
       "url": "https://www.anthropic.com/news/claude-frontier-academy",
-      "score": 62,
-      "summary_oneline": "Anthropicが1億ドルを投じ1万人のエンジニア育成とエンタープライズAI人材不足解消を目指す「Claude Frontier Academy」発表",
+      "score": 68,
+      "summary_oneline": "Anthropicが1億ドルを投資し1万人のエンジニアを育成するClaude Frontier Academyを開設。企業AI人材不足に対応。",
       "tags": [
         "anthropic",
         "education",
@@ -129,30 +129,142 @@
       "published_at": null
     },
     {
+      "id": "anthropic-2026-usage-policy-update",
+      "source": "anthropic",
+      "title": "2026 Usage Policy update",
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "score": 65,
+      "summary_oneline": "Anthropicが2026年版利用ポリシーを更新。Claude利用に関するルールが改定された。",
+      "tags": [
+        "anthropic",
+        "policy",
+        "claude"
+      ],
+      "published_at": null
+    },
+    {
       "id": "gh-trending-koala73-worldmonitor",
       "source": "github",
       "title": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
-      "score": 62,
-      "summary_oneline": "地政学・紛争・市場・カントリーリスクのリアルタイム情報をMCPサーバー経由で提供するオープンソースダッシュボード",
+      "score": 65,
+      "summary_oneline": "地政学・市場・リスクをリアルタイム集計するオープンソースダッシュボード。MCPサーバーとREST APIも提供。",
       "tags": [
         "mcp",
-        "dashboard",
-        "open-source"
+        "open-source",
+        "dashboard"
       ],
       "published_at": null
+    },
+    {
+      "id": "anthropic-anthropic-launches-roadshow-for-proposed-initial-public-offe",
+      "source": "anthropic",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "score": 62,
+      "summary_oneline": "AnthropicがIPO向けのロードショーを開始。上場に向けた機関投資家への説明活動を本格化。",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "corporate"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1183888342",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "score": 62,
+      "summary_oneline": "Claude CodeやGrokなど複数サブスクリプションでボット群を管理できるデスクトップ・モバイル対応フリートツール。",
+      "tags": [
+        "claude-code",
+        "agent-sdk",
+        "fleet"
+      ],
+      "published_at": "2026-12-11T22:00:45Z"
     },
     {
       "id": "anthropic-joint-statement-from-anthropic-and-openai-on-recent-advances",
       "source": "anthropic",
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "score": 60,
-      "summary_oneline": "AnthropicとOpenAIが暗号分野での進展に関する共同声明を発表。未公開モデルのテスト中に発見した脆弱性も含む",
+      "score": 62,
+      "summary_oneline": "AnthropicとOpenAIが暗号技術の最新動向に関する共同声明を発表。未公開モデルのテスト中に発見した脆弱性も報告。",
       "tags": [
         "anthropic",
         "security",
-        "cryptography"
+        "research"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-strengthening-our-defenses-against-distillation-attacks",
+      "source": "anthropic",
+      "title": "Strengthening our defenses against distillation attacks",
+      "url": "https://www.anthropic.com/news/distillation-defenses",
+      "score": 60,
+      "summary_oneline": "Anthropicがモデル蒸留攻撃への防御を強化。蒸留による知識漏洩を防ぐための技術的対策を詳説。",
+      "tags": [
+        "anthropic",
+        "security",
+        "research"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-hindsightai-hindsight",
+      "source": "github",
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "score": 60,
+      "summary_oneline": "AIエージェントが経験から学習する記憶システム「Hindsight」がオープンソースで公開された。",
+      "tags": [
+        "agent-sdk",
+        "memory",
+        "open-source"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-weave-os-router",
+      "source": "github",
+      "title": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "score": 60,
+      "summary_oneline": "エージェントシステム向けモデルルーター。50ms以下でプロンプトを適切なモデルへ振り分け、コストを最大70%削減。",
+      "tags": [
+        "agent-sdk",
+        "llm",
+        "routing"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-expanding-our-partnership-with-gsa-to-bring-claude-to-all-le",
+      "source": "anthropic",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "score": 60,
+      "summary_oneline": "AnthropicがGSAとの提携を拡大。Claudeを連邦・州・地方政府の全レベルに展開することを発表。",
+      "tags": [
+        "anthropic",
+        "enterprise",
+        "government"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
+      "source": "anthropic",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "score": 60,
+      "summary_oneline": "AnthropicがIPOに向けてSECにS-1申請書を提出。上場プロセスが正式に始動した。",
+      "tags": [
+        "anthropic",
+        "ipo",
+        "corporate"
       ],
       "published_at": null
     },
@@ -162,11 +274,11 @@
       "title": "Introducing the Anthropic Cyber Mission",
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "score": 60,
-      "summary_oneline": "Anthropicがサイバーセキュリティ分野における使命と具体的な取り組みを公式に発表",
+      "summary_oneline": "AnthropicがCyber Missionを発表。サイバーセキュリティ分野でのAI活用支援に取り組む姿勢を示す。",
       "tags": [
         "anthropic",
-        "cybersecurity",
-        "ai-safety"
+        "security",
+        "cyber"
       ],
       "published_at": null
     }
