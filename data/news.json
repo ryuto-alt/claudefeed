@@ -1,18 +1,30 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-19T22:01:14.099Z",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-20T22:01:06.331Z",
   "top": [
     {
       "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "anthropic",
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 88,
-      "summary_oneline": "Anthropic、Agent SkillsをAgentic AI Foundationへ寄贈し標準化を進める",
+      "score": 90,
+      "summary_oneline": "Agent Skills をAgentic AI Foundationへ寄贈したとの発表",
       "tags": [
         "agent-skills",
-        "claude-code",
-        "standards"
+        "anthropic"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-sickn33-agentic-awesome-skills",
+      "source": "github",
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "score": 84,
+      "summary_oneline": "Claude Code等向け再利用可能スキル3,800件超のカタログとローカル検索機能",
+      "tags": [
+        "skills",
+        "claude-code"
       ],
       "published_at": null
     },
@@ -22,97 +34,76 @@
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "score": 82,
-      "summary_oneline": "Claude Code等向けのスキル・メモリ・セキュリティを備えたエージェントハーネス最適化集",
+      "summary_oneline": "Claude Code等向けスキル・メモリ・セキュリティを備えたエージェントハーネス最適化集",
       "tags": [
         "claude-code",
         "skills",
         "harness"
       ],
-      "published_at": "2026-12-19T10:14:38Z"
-    },
-    {
-      "id": "gh-trending-sickn33-agentic-awesome-skills",
-      "source": "github",
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "score": 80,
-      "summary_oneline": "Claude Code・Codex等で使える3,800超のスキル集。CLI/MCP/プラグイン対応",
-      "tags": [
-        "skills",
-        "claude-code",
-        "mcp"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-mattpocock-skills",
-      "source": "github",
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "score": 76,
-      "summary_oneline": "Matt Pocock氏の実務向け.agentsスキル集。Claude Code等で流用可能",
-      "tags": [
-        "skills",
-        "claude-code",
-        "tips"
-      ],
-      "published_at": null
+      "published_at": "2026-12-20T15:03:28Z"
     },
     {
       "id": "gh-topic-1183888342",
       "source": "github",
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "score": 72,
-      "summary_oneline": "Claude Code等のエージェントを複数並列で動かす管理ツール。デスクトップ・モバイル対応",
+      "score": 78,
+      "summary_oneline": "Claude Code等を複数並列で動かすエージェント群管理ツール。デスクトップ/モバイル対応",
       "tags": [
         "claude-code",
-        "orchestration",
-        "oss"
+        "multi-agent"
       ],
-      "published_at": "2026-12-19T22:00:43Z"
+      "published_at": "2026-12-20T22:00:47Z"
     },
     {
-      "id": "gh-trending-0x4m4-hexstrike-ai",
+      "id": "gh-trending-snailsploit-claude-red",
       "source": "github",
-      "title": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "title": "SnailSploit/Claude-Red",
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "score": 66,
+      "summary_oneline": "Claude skills形式の攻撃的セキュリティ向けSKILL.mdライブラリ",
+      "tags": [
+        "skills",
+        "security"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-1jehuang-jcode",
+      "source": "github",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "score": 64,
+      "summary_oneline": "マルチエージェント開発向けRust製の高性能コーディングエージェントハーネス",
+      "tags": [
+        "coding-agent",
+        "rust"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-ag-ui-protocol-ag-ui",
+      "source": "github",
+      "title": "ag-ui-protocol/ag-ui",
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
       "score": 62,
-      "summary_oneline": "AIエージェントから150以上のセキュリティツールを実行するMCPサーバー",
+      "summary_oneline": "エージェントをフロントエンドに組み込むAG-UIプロトコル",
       "tags": [
-        "mcp",
-        "security",
-        "oss"
+        "agent-protocol"
       ],
       "published_at": null
     },
     {
-      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and c…",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "score": 60,
-      "summary_oneline": "Anthropicが新規株式公開の完了を発表。引受会社の追加購入権も全額行使",
-      "tags": [
-        "anthropic",
-        "ipo",
-        "news"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1266797999",
+      "id": "gh-topic-1024554267",
       "source": "github",
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
+      "title": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
       "score": 60,
-      "summary_oneline": "AIエージェントに「書かないコードが最良」と考えさせるルール集。GitHubで急伸",
+      "summary_oneline": "使うほど成長するAIエージェント NousResearch hermes-agent",
       "tags": [
-        "agent",
-        "prompts",
-        "oss"
+        "agent"
       ],
-      "published_at": "2026-12-14T17:44:57Z"
+      "published_at": "2026-12-20T21:59:38Z"
     }
   ],
   "extras": []
