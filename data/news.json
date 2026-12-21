@@ -1,95 +1,86 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-20T22:01:06.331Z",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T22:01:08.388Z",
   "top": [
     {
       "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "anthropic",
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 90,
-      "summary_oneline": "Agent Skills をAgentic AI Foundationへ寄贈したとの発表",
-      "tags": [
-        "agent-skills",
-        "anthropic"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-sickn33-agentic-awesome-skills",
-      "source": "github",
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "score": 84,
-      "summary_oneline": "Claude Code等向け再利用可能スキル3,800件超のカタログとローカル検索機能",
+      "score": 88,
+      "summary_oneline": "Agent SkillsをAgentic AI Foundationへ寄贈すると発表",
       "tags": [
         "skills",
-        "claude-code"
+        "agent-sdk",
+        "oss"
       ],
       "published_at": null
     },
     {
-      "id": "gh-topic-1136590548",
+      "id": "gh-trending-affaan-m-ecc",
       "source": "github",
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "score": 82,
-      "summary_oneline": "Claude Code等向けスキル・メモリ・セキュリティを備えたエージェントハーネス最適化集",
+      "score": 84,
+      "summary_oneline": "Claude Code等向けのスキル・メモリ・セキュリティを備えたエージェントハーネス最適化集",
       "tags": [
         "claude-code",
         "skills",
         "harness"
       ],
-      "published_at": "2026-12-20T15:03:28Z"
+      "published_at": null
     },
     {
-      "id": "gh-topic-1183888342",
+      "id": "gh-topic-1200597263",
       "source": "github",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "score": 78,
-      "summary_oneline": "Claude Code等を複数並列で動かすエージェント群管理ツール。デスクトップ/モバイル対応",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "score": 82,
+      "summary_oneline": "コードベースを知識グラフ化するClaude Code用/graphifyスキル",
       "tags": [
         "claude-code",
-        "multi-agent"
+        "skills",
+        "knowledge-graph"
       ],
-      "published_at": "2026-12-20T22:00:47Z"
+      "published_at": "2026-12-20T21:13:47Z"
     },
     {
-      "id": "gh-trending-snailsploit-claude-red",
+      "id": "gh-trending-scenario-labs-skills",
       "source": "github",
-      "title": "SnailSploit/Claude-Red",
-      "url": "https://github.com/SnailSploit/Claude-Red",
+      "title": "scenario-labs/skills",
+      "url": "https://github.com/scenario-labs/skills",
+      "score": 70,
+      "summary_oneline": "Scenario MCP経由で画像・動画・3Dを生成するエージェント向けスキル集",
+      "tags": [
+        "mcp",
+        "skills",
+        "media"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-updating-claude-s-constitution",
+      "source": "anthropic",
+      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "score": 66,
-      "summary_oneline": "Claude skills形式の攻撃的セキュリティ向けSKILL.mdライブラリ",
+      "summary_oneline": "Claudeの憲法（振る舞いの指針）を更新したとの発表",
+      "tags": [
+        "claude",
+        "alignment"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-mengto-skills",
+      "source": "github",
+      "title": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "score": 62,
+      "summary_oneline": "MengToによるエージェントスキル集のリポジトリ",
       "tags": [
         "skills",
-        "security"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-1jehuang-jcode",
-      "source": "github",
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "score": 64,
-      "summary_oneline": "マルチエージェント開発向けRust製の高性能コーディングエージェントハーネス",
-      "tags": [
-        "coding-agent",
-        "rust"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-ag-ui-protocol-ag-ui",
-      "source": "github",
-      "title": "ag-ui-protocol/ag-ui",
-      "url": "https://github.com/ag-ui-protocol/ag-ui",
-      "score": 62,
-      "summary_oneline": "エージェントをフロントエンドに組み込むAG-UIプロトコル",
-      "tags": [
-        "agent-protocol"
+        "claude-code"
       ],
       "published_at": null
     },
@@ -99,11 +90,51 @@
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "score": 60,
-      "summary_oneline": "使うほど成長するAIエージェント NousResearch hermes-agent",
+      "summary_oneline": "NousResearchの成長するエージェント hermes-agent",
       "tags": [
-        "agent"
+        "agent",
+        "oss"
       ],
-      "published_at": "2026-12-20T21:59:38Z"
+      "published_at": "2026-12-21T21:59:00Z"
+    },
+    {
+      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
+      "source": "anthropic",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "score": 60,
+      "summary_oneline": "AnthropicがSECにS-1を提出し新規株式公開を申請",
+      "tags": [
+        "anthropic",
+        "ipo"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ opt",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "score": 60,
+      "summary_oneline": "AnthropicのIPOが完了、追加株式購入オプションも全額行使",
+      "tags": [
+        "anthropic",
+        "ipo"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-1jehuang-jcode",
+      "source": "github",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "score": 60,
+      "summary_oneline": "コーディングエージェント系のjcodeがGitHubトレンド入り",
+      "tags": [
+        "coding-agent",
+        "oss"
+      ],
+      "published_at": null
     }
   ],
   "extras": []
