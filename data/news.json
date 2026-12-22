@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-21T22:01:08.388Z",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T22:01:11.352Z",
   "top": [
     {
       "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
@@ -8,25 +8,49 @@
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "score": 88,
-      "summary_oneline": "Agent SkillsをAgentic AI Foundationへ寄贈すると発表",
+      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationへ寄贈したと発表",
       "tags": [
-        "skills",
-        "agent-sdk",
-        "oss"
+        "agent-skills",
+        "anthropic"
       ],
       "published_at": null
     },
     {
-      "id": "gh-trending-affaan-m-ecc",
+      "id": "gh-topic-1136590548",
       "source": "github",
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "score": 84,
-      "summary_oneline": "Claude Code等向けのスキル・メモリ・セキュリティを備えたエージェントハーネス最適化集",
+      "score": 72,
+      "summary_oneline": "Claude Code等向けエージェント設定・スキル集のOSSリポジトリ",
       "tags": [
         "claude-code",
+        "skills"
+      ],
+      "published_at": "2026-12-22T11:17:20Z"
+    },
+    {
+      "id": "gh-trending-google-skills",
+      "source": "github",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "score": 70,
+      "summary_oneline": "Googleが公開したエージェント向けスキル集のリポジトリ",
+      "tags": [
         "skills",
-        "harness"
+        "agent"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-nextlevelbuilder-ui-ux-pro-max-skill",
+      "source": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 66,
+      "summary_oneline": "UI/UXデザイン知識をAIコーディングエージェント用スキルにまとめたOSS",
+      "tags": [
+        "skills",
+        "claude-code"
       ],
       "published_at": null
     },
@@ -35,39 +59,37 @@
       "source": "github",
       "title": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
-      "score": 82,
-      "summary_oneline": "コードベースを知識グラフ化するClaude Code用/graphifyスキル",
+      "score": 64,
+      "summary_oneline": "コードやドキュメントを知識グラフ化しAIアシスタントに渡すツール",
       "tags": [
-        "claude-code",
-        "skills",
+        "agent",
         "knowledge-graph"
       ],
       "published_at": "2026-12-20T21:13:47Z"
     },
     {
-      "id": "gh-trending-scenario-labs-skills",
-      "source": "github",
-      "title": "scenario-labs/skills",
-      "url": "https://github.com/scenario-labs/skills",
-      "score": 70,
-      "summary_oneline": "Scenario MCP経由で画像・動画・3Dを生成するエージェント向けスキル集",
+      "id": "anthropic-updating-claude-s-constitutionwe-ve-updated-claude-s-constit",
+      "source": "anthropic",
+      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training C…",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "score": 62,
+      "summary_oneline": "AnthropicがClaudeの行動規範を記したconstitutionを更新",
       "tags": [
-        "mcp",
-        "skills",
-        "media"
+        "anthropic",
+        "claude"
       ],
       "published_at": null
     },
     {
-      "id": "anthropic-updating-claude-s-constitution",
-      "source": "anthropic",
-      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "score": 66,
-      "summary_oneline": "Claudeの憲法（振る舞いの指針）を更新したとの発表",
+      "id": "gh-trending-kalil0321-reverse-api-engineer",
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "score": 62,
+      "summary_oneline": "ブラウザ通信を解析しAPI操作を逆生成するWeb自動化ツール",
       "tags": [
-        "claude",
-        "alignment"
+        "web-automation",
+        "agent"
       ],
       "published_at": null
     },
@@ -77,10 +99,72 @@
       "title": "MengTo/Skills",
       "url": "https://github.com/MengTo/Skills",
       "score": 62,
-      "summary_oneline": "MengToによるエージェントスキル集のリポジトリ",
+      "summary_oneline": "AIエージェント向けスキルを集めたリポジトリ",
       "tags": [
-        "skills",
-        "claude-code"
+        "skills"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-1jehuang-jcode",
+      "source": "github",
+      "title": "1jehuang/jcode",
+      "url": "https://github.com/1jehuang/jcode",
+      "score": 62,
+      "summary_oneline": "Rust製のコーディングエージェントCLI",
+      "tags": [
+        "coding-agent"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1183888342",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "score": 62,
+      "summary_oneline": "複数のコーディングエージェントを並行管理するためのツール",
+      "tags": [
+        "claude-code",
+        "agent"
+      ],
+      "published_at": "2026-12-22T22:00:47Z"
+    },
+    {
+      "id": "anthropic-piloting-a-speed-limit-on-ai-self-improvement",
+      "source": "anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "score": 60,
+      "summary_oneline": "AI自己改善の速度に上限を設ける試験運用についてのAnthropic発表",
+      "tags": [
+        "anthropic",
+        "safety"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-google-research-harness2",
+      "source": "github",
+      "title": "google-research/harness2",
+      "url": "https://github.com/google-research/harness2",
+      "score": 60,
+      "summary_oneline": "Google Researchによるエージェントハーネスのリポジトリ",
+      "tags": [
+        "agent",
+        "harness"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-earendil-works-pi",
+      "source": "github",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "score": 60,
+      "summary_oneline": "コーディングエージェント基盤のトレンドOSS",
+      "tags": [
+        "coding-agent"
       ],
       "published_at": null
     },
@@ -90,51 +174,12 @@
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "score": 60,
-      "summary_oneline": "NousResearchの成長するエージェント hermes-agent",
+      "summary_oneline": "自己改善型を掲げるオープンソースのAIエージェント",
       "tags": [
         "agent",
         "oss"
       ],
-      "published_at": "2026-12-21T21:59:00Z"
-    },
-    {
-      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
-      "source": "anthropic",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "score": 60,
-      "summary_oneline": "AnthropicがSECにS-1を提出し新規株式公開を申請",
-      "tags": [
-        "anthropic",
-        "ipo"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
-      "source": "anthropic",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ opt",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "score": 60,
-      "summary_oneline": "AnthropicのIPOが完了、追加株式購入オプションも全額行使",
-      "tags": [
-        "anthropic",
-        "ipo"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-1jehuang-jcode",
-      "source": "github",
-      "title": "1jehuang/jcode",
-      "url": "https://github.com/1jehuang/jcode",
-      "score": 60,
-      "summary_oneline": "コーディングエージェント系のjcodeがGitHubトレンド入り",
-      "tags": [
-        "coding-agent",
-        "oss"
-      ],
-      "published_at": null
+      "published_at": "2026-12-22T21:59:16Z"
     }
   ],
   "extras": []
