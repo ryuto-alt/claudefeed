@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-23T22:01:09.424Z",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-24T22:01:10.624Z",
   "top": [
     {
       "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
@@ -8,64 +8,39 @@
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
       "score": 88,
-      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationへ寄贈",
+      "summary_oneline": "Agent SkillsをAgentic AI Foundationへ寄贈したと発表",
       "tags": [
-        "skills",
         "agent-skills",
-        "anthropic"
+        "anthropic",
+        "oss"
       ],
       "published_at": null
     },
     {
-      "id": "cc-release-493905807",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.357",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-      "score": 82,
-      "summary_oneline": "Claude Code v2.1.357: バグ修正と信頼性の改善",
-      "tags": [
-        "claude-code",
-        "release-notes"
-      ],
-      "published_at": "2026-12-23T03:05:04Z"
-    },
-    {
-      "id": "cc-release-493306597",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.356",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
-      "score": 72,
-      "summary_oneline": "Claude Code v2.1.356のリリース",
-      "tags": [
-        "claude-code",
-        "release-notes"
-      ],
-      "published_at": "2026-12-22T18:45:18Z"
-    },
-    {
-      "id": "cc-release-492297121",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.355",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-      "score": 70,
-      "summary_oneline": "Claude Code v2.1.355のリリース",
-      "tags": [
-        "claude-code",
-        "release-notes"
-      ],
-      "published_at": "2026-12-22T05:55:45Z"
-    },
-    {
-      "id": "gh-trending-google-skills",
+      "id": "gh-trending-anthropics-skills",
       "source": "github",
-      "title": "google/skills",
-      "url": "https://github.com/google/skills",
-      "score": 70,
-      "summary_oneline": "Google製品・技術向けのAgent Skillsを集めたリポジトリ",
+      "title": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "score": 86,
+      "summary_oneline": "Agent Skills公式リポジトリ。Claude Code向けスキルの公式サンプル集",
       "tags": [
         "skills",
-        "agent-skills",
+        "claude-code",
         "github"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-anthropics-sandbox-runtime",
+      "source": "github",
+      "title": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "score": 82,
+      "summary_oneline": "OSレベルでファイル・ネットワーク制限をかける軽量サンドボックスツール",
+      "tags": [
+        "sandbox",
+        "agent-sdk",
+        "security"
       ],
       "published_at": null
     },
@@ -74,38 +49,81 @@
       "source": "github",
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "score": 70,
-      "summary_oneline": "Claude Code向けエージェントハーネス最適化集(ECC)",
+      "score": 80,
+      "summary_oneline": "Claude Code等向けのスキル・メモリ・セキュリティを備えたエージェントハーネス",
       "tags": [
         "claude-code",
-        "harness",
-        "github"
+        "skills",
+        "harness"
       ],
       "published_at": "2026-12-23T12:51:01Z"
     },
     {
-      "id": "cc-release-491613170",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.354",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "score": 66,
-      "summary_oneline": "Claude Code v2.1.354のリリース",
+      "id": "gh-trending-pingdotgg-t3code",
+      "source": "github",
+      "title": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "score": 78,
+      "summary_oneline": "Claude CodeやCodexをPCやスマホから操作するためのツール",
       "tags": [
         "claude-code",
-        "release-notes"
+        "remote",
+        "tooling"
       ],
-      "published_at": "2026-12-21T19:35:06Z"
+      "published_at": null
     },
     {
-      "id": "gh-trending-mengto-skills",
+      "id": "gh-topic-1200597263",
       "source": "github",
-      "title": "MengTo/Skills",
-      "url": "https://github.com/MengTo/Skills",
-      "score": 64,
-      "summary_oneline": "Claude向けスキル集のGitHubリポジトリ",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "score": 76,
+      "summary_oneline": "コードベースを知識グラフ化するClaude Code向け/graphifyスキル",
+      "tags": [
+        "claude-code",
+        "skills",
+        "knowledge-graph"
+      ],
+      "published_at": "2026-12-23T23:33:17Z"
+    },
+    {
+      "id": "gh-trending-stablyai-orca",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "score": 74,
+      "summary_oneline": "Claude Code等を複数並行で動かすボット群管理ツール",
+      "tags": [
+        "claude-code",
+        "multi-agent",
+        "tooling"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-kalil0321-reverse-api-engineer",
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "score": 72,
+      "summary_oneline": "Webサイトを型付きAPIクライアントに変換。Claude Code対応",
+      "tags": [
+        "claude-code",
+        "web-automation",
+        "api"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-google-skills",
+      "source": "github",
+      "title": "google/skills",
+      "url": "https://github.com/google/skills",
+      "score": 70,
+      "summary_oneline": "Google製品向けのAgent Skills集",
       "tags": [
         "skills",
-        "claude-code",
+        "google",
         "github"
       ],
       "published_at": null
@@ -115,118 +133,140 @@
       "source": "github",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 64,
-      "summary_oneline": "UI/UX設計を支援するエージェントスキル集",
+      "score": 68,
+      "summary_oneline": "UI/UXデザイン知見を提供するAIスキル",
       "tags": [
         "skills",
-        "ui-ux",
-        "github"
+        "design",
+        "claude-code"
       ],
       "published_at": null
     },
     {
-      "id": "anthropic-updating-claude-s-constitutionwe-ve-updated-claude-s-constit",
-      "source": "anthropic",
-      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training C…",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "score": 62,
-      "summary_oneline": "Anthropicが Claudeの行動指針となる憲法を更新",
+      "id": "gh-trending-earendil-works-pi",
+      "source": "github",
+      "title": "earendil-works/pi",
+      "url": "https://github.com/earendil-works/pi",
+      "score": 66,
+      "summary_oneline": "統合LLM API・エージェントループ・コーディングCLIを備えたツールキット",
       "tags": [
-        "anthropic",
-        "claude"
+        "agent",
+        "coding-cli",
+        "llm"
       ],
       "published_at": null
-    },
-    {
-      "id": "cc-release-488229910",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.353",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "score": 62,
-      "summary_oneline": "Claude Code v2.1.353のリリース",
-      "tags": [
-        "claude-code",
-        "release-notes"
-      ],
-      "published_at": "2026-12-18T20:34:55Z"
-    },
-    {
-      "id": "gh-topic-1183888342",
-      "source": "github",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "score": 62,
-      "summary_oneline": "stablyai/orca: Claude関連トピックのGitHubリポジトリ",
-      "tags": [
-        "claude-code",
-        "github"
-      ],
-      "published_at": "2026-12-23T21:58:55Z"
-    },
-    {
-      "id": "gh-topic-1200597263",
-      "source": "github",
-      "title": "Graphify-Labs/graphify",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "score": 62,
-      "summary_oneline": "Graphify: Claude関連トピックのGitHubリポジトリ",
-      "tags": [
-        "claude-code",
-        "github"
-      ],
-      "published_at": "2026-12-20T21:13:47Z"
-    },
-    {
-      "id": "cc-release-486557951",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.352",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "score": 60,
-      "summary_oneline": "Claude Code v2.1.352のリリース",
-      "tags": [
-        "claude-code",
-        "release-notes"
-      ],
-      "published_at": "2026-12-17T18:35:15Z"
     },
     {
       "id": "gh-trending-alibaba-open-code-review",
       "source": "github",
       "title": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "score": 60,
-      "summary_oneline": "Alibabaによるオープンソースのコードレビューツール",
+      "score": 64,
+      "summary_oneline": "決定論的パイプラインとLLMを組み合わせたAlibabaのコードレビューツール",
       "tags": [
         "code-review",
-        "github"
+        "llm",
+        "oss"
       ],
       "published_at": null
     },
     {
-      "id": "gh-topic-1209966933",
+      "id": "gh-trending-nvidia-noca",
       "source": "github",
-      "title": "morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "score": 60,
-      "summary_oneline": "morluto/rea: Claude関連トピックのGitHubリポジトリ",
+      "title": "NVIDIA/NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "score": 63,
+      "summary_oneline": "NVIDIAのデスクトップ・ブラウザ操作用コンピュータ利用エージェント",
+      "tags": [
+        "computer-use",
+        "agent",
+        "nvidia"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-pydantic-monty",
+      "source": "github",
+      "title": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "score": 62,
+      "summary_oneline": "AI生成コード向けのRust製セキュアなPythonサンドボックス",
+      "tags": [
+        "sandbox",
+        "python",
+        "rust"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "anthropic-updating-claude-s-constitutionwe-ve-updated-claude-s-constit",
+      "source": "anthropic",
+      "title": "Updating Claude’s constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "score": 61,
+      "summary_oneline": "Claudeの憲法を更新。訓練で目指す性格と振る舞いを記述",
       "tags": [
         "claude",
-        "github"
+        "constitution",
+        "anthropic"
       ],
-      "published_at": "2026-12-23T21:57:37Z"
+      "published_at": null
     },
     {
       "id": "gh-topic-1024554267",
       "source": "github",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 60,
-      "summary_oneline": "NousResearch/hermes-agent: オープンなエージェント実装",
+      "score": 61,
+      "summary_oneline": "使うほど成長するエージェント、Nous Researchのhermes-agent",
       "tags": [
         "agent",
-        "github"
+        "llm",
+        "oss"
       ],
-      "published_at": "2026-12-23T22:00:27Z"
+      "published_at": "2026-12-24T21:53:38Z"
+    },
+    {
+      "id": "anthropic-piloting-a-speed-limit-on-ai-self-improvement",
+      "source": "anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "score": 60,
+      "summary_oneline": "AI自己改善に速度制限を設けるパイロットの発表",
+      "tags": [
+        "safety",
+        "anthropic",
+        "policy"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-berriai-litellm",
+      "source": "github",
+      "title": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "score": 60,
+      "summary_oneline": "100以上のLLM APIを統一形式で呼べるRustコアのAIゲートウェイ",
+      "tags": [
+        "llm",
+        "gateway",
+        "oss"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-193215554",
+      "source": "github",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 60,
+      "summary_oneline": "AI機能を備えたワークフロー自動化基盤n8n",
+      "tags": [
+        "automation",
+        "workflow",
+        "oss"
+      ],
+      "published_at": "2026-12-24T17:21:40Z"
     }
   ],
   "extras": []
