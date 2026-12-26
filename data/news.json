@@ -1,18 +1,30 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-25T22:01:06.364Z",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-26T22:01:07.220Z",
   "top": [
+    {
+      "id": "gh-trending-anthropics-claude-code-action",
+      "source": "github",
+      "title": "anthropics/claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "score": 92,
+      "summary_oneline": "Claude CodeをGitHub Actionsで動かす公式アクション。PR・Issue上で利用可能",
+      "tags": [
+        "claude-code",
+        "github-actions"
+      ],
+      "published_at": null
+    },
     {
       "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
       "source": "anthropic",
       "title": "Donating Agent Skills to the Agentic AI Foundation",
       "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 88,
-      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationへ寄贈すると発表",
+      "score": 86,
+      "summary_oneline": "AnthropicがAgent Skills仕様をAgentic AI Foundationへ寄贈",
       "tags": [
         "skills",
-        "agent-sdk",
-        "anthropic"
+        "agent-sdk"
       ],
       "published_at": null
     },
@@ -21,12 +33,12 @@
       "source": "github",
       "title": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "score": 76,
-      "summary_oneline": "Claude Code等のエージェントハーネスを最適化するOSS「ECC」",
+      "score": 82,
+      "summary_oneline": "Claude Code向けエージェントハーネス最適化集(skills・hooks等)のOSS",
       "tags": [
         "claude-code",
-        "hooks",
-        "oss"
+        "skills",
+        "hooks"
       ],
       "published_at": "2026-12-23T12:51:01Z"
     },
@@ -35,68 +47,50 @@
       "source": "github",
       "title": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 72,
-      "summary_oneline": "UI/UXデザイン向けSkillsを提供するGitHubトレンドのリポジトリ",
+      "score": 74,
+      "summary_oneline": "Claude Code等で使えるUI/UXデザイン支援スキル集",
       "tags": [
         "skills",
-        "claude-code",
-        "ui"
+        "claude-code"
       ],
       "published_at": null
-    },
-    {
-      "id": "gh-trending-pingdotgg-t3code",
-      "source": "github",
-      "title": "pingdotgg/t3code",
-      "url": "https://github.com/pingdotgg/t3code",
-      "score": 68,
-      "summary_oneline": "Claude Code等のコーディングエージェント向けGUI「t3code」がトレンド入り",
-      "tags": [
-        "claude-code",
-        "gui",
-        "oss"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1200597263",
-      "source": "github",
-      "title": "Graphify-Labs/graphify",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "score": 66,
-      "summary_oneline": "コードベースを知識グラフ化しAIコーディング支援に使う「graphify」",
-      "tags": [
-        "claude-code",
-        "skills",
-        "oss"
-      ],
-      "published_at": "2026-12-23T23:33:17Z"
     },
     {
       "id": "gh-topic-1183888342",
       "source": "github",
       "title": "stablyai/orca",
       "url": "https://github.com/stablyai/orca",
-      "score": 65,
-      "summary_oneline": "複数のコーディングエージェントを並列管理するツール「orca」",
+      "score": 72,
+      "summary_oneline": "Claude Code等の複数コーディングエージェントを並行管理するツール",
       "tags": [
         "claude-code",
-        "agents",
-        "oss"
+        "agents"
       ],
-      "published_at": "2026-12-25T22:00:14Z"
+      "published_at": "2026-12-26T22:00:44Z"
+    },
+    {
+      "id": "gh-topic-1200597263",
+      "source": "github",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "score": 70,
+      "summary_oneline": "コードベースを知識グラフ化しClaude等のコーディングエージェントに渡すツール",
+      "tags": [
+        "claude-code",
+        "knowledge-graph"
+      ],
+      "published_at": "2026-12-26T19:17:04Z"
     },
     {
       "id": "anthropic-updating-claude-s-constitutionwe-ve-updated-claude-s-constit",
       "source": "anthropic",
-      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training C…",
+      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and",
       "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "score": 62,
-      "summary_oneline": "Anthropicが、Claudeの性格と振る舞いを定めた憲法を更新",
+      "score": 68,
+      "summary_oneline": "AnthropicがClaudeの憲法(行動指針)を更新",
       "tags": [
-        "anthropic",
         "claude",
-        "policy"
+        "safety"
       ],
       "published_at": null
     },
@@ -105,28 +99,116 @@
       "source": "github",
       "title": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 61,
-      "summary_oneline": "自己改善型エージェントフレームワーク「hermes-agent」が更新",
+      "score": 66,
+      "summary_oneline": "Nous Researchによる自己改善型エージェントのOSS",
       "tags": [
         "agents",
-        "oss",
-        "llm"
+        "oss"
       ],
-      "published_at": "2026-12-25T21:55:29Z"
+      "published_at": "2026-12-26T21:58:46Z"
+    },
+    {
+      "id": "gh-trending-kalil0321-reverse-api-engineer",
+      "source": "github",
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "score": 64,
+      "summary_oneline": "Webサイトの内部APIを解析・再現するリバースAPIツール",
+      "tags": [
+        "web-automation",
+        "agents"
+      ],
+      "published_at": null
     },
     {
       "id": "gh-trending-alibaba-open-code-review",
       "source": "github",
       "title": "alibaba/open-code-review",
       "url": "https://github.com/alibaba/open-code-review",
-      "score": 60,
-      "summary_oneline": "AlibabaによるAIコードレビュー用OSS「open-code-review」",
+      "score": 64,
+      "summary_oneline": "Alibabaによるオープンソースのコードレビューツール",
       "tags": [
         "code-review",
-        "oss",
-        "llm"
+        "oss"
       ],
       "published_at": null
+    },
+    {
+      "id": "anthropic-piloting-a-speed-limit-on-ai-self-improvement",
+      "source": "anthropic",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "score": 62,
+      "summary_oneline": "Anthropic、AI自己改善に速度制限を設けるパイロットを発表",
+      "tags": [
+        "anthropic",
+        "safety"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-sergebulaev-linkedin-skills",
+      "source": "github",
+      "title": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "score": 62,
+      "summary_oneline": "LinkedIn運用向けのClaudeスキル集",
+      "tags": [
+        "skills"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-agegr-pi-web",
+      "source": "github",
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "score": 62,
+      "summary_oneline": "コーディングエージェント向けWeb UI(pi-web)",
+      "tags": [
+        "agents",
+        "web-ui"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-193215554",
+      "source": "github",
+      "title": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "score": 62,
+      "summary_oneline": "ワークフロー自動化n8nがAI連携機能で更新",
+      "tags": [
+        "automation",
+        "oss"
+      ],
+      "published_at": "2026-12-26T20:31:59Z"
+    },
+    {
+      "id": "anthropic-anthropic-announces-closing-of-initial-public-offering-inclu",
+      "source": "anthropic",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ opt",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "score": 60,
+      "summary_oneline": "AnthropicがIPOのクローズを発表",
+      "tags": [
+        "anthropic",
+        "business"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1209966933",
+      "source": "github",
+      "title": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "score": 60,
+      "summary_oneline": "リバースエンジニアリング支援のClaude関連OSS(rea)",
+      "tags": [
+        "claude",
+        "oss"
+      ],
+      "published_at": "2026-12-26T21:59:01Z"
     }
   ],
   "extras": []
