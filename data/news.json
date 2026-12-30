@@ -1,27 +1,168 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-29T22:01:05.258Z",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T22:01:11.375Z",
   "top": [
+    {
+      "id": "cc-release-491613170",
+      "source": "anthropic",
+      "title": "Claude Code v2.1.354",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "score": 97,
+      "summary_oneline": "Claude Code v2.1.354: Opus 5.6/Sonnet 5.6を追加、既定モデルに(1Mコンテキスト)",
+      "tags": [
+        "claude-code",
+        "release",
+        "models"
+      ],
+      "published_at": "2026-12-21T19:35:06Z"
+    },
+    {
+      "id": "cc-release-488229910",
+      "source": "anthropic",
+      "title": "Claude Code v2.1.353",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "score": 95,
+      "summary_oneline": "Claude Code v2.1.353: MCPサーバー由来のスキルが一般提供、claude -pにearlier_results追加",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "skills"
+      ],
+      "published_at": "2026-12-18T20:34:55Z"
+    },
+    {
+      "id": "cc-release-486557951",
+      "source": "anthropic",
+      "title": "Claude Code v2.1.352",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "score": 94,
+      "summary_oneline": "Claude Code v2.1.352: /code-review --stack追加、MCPツール引数単位のdeny/askルール対応",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "release"
+      ],
+      "published_at": "2026-12-17T18:35:15Z"
+    },
+    {
+      "id": "cc-release-484975428",
+      "source": "anthropic",
+      "title": "Claude Code v2.1.349",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "score": 93,
+      "summary_oneline": "Claude Code v2.1.349: MCPサーバーのイベント購読(ベータ)とClaude Platformプラグインを追加",
+      "tags": [
+        "claude-code",
+        "mcp",
+        "release"
+      ],
+      "published_at": "2026-12-16T18:15:07Z"
+    },
     {
       "id": "cc-release-495551376",
       "source": "anthropic",
       "title": "Claude Code v2.1.358",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
-      "score": 98,
-      "summary_oneline": "Claude Code v2.1.358 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 84,
+      "summary_oneline": "Claude Code v2.1.358: WindowsのGit Bashでauto modeのrm判定を改善",
       "tags": [
         "claude-code",
-        "release"
+        "release",
+        "windows"
       ],
       "published_at": "2026-12-24T03:55:01Z"
+    },
+    {
+      "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
+      "source": "anthropic",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "score": 82,
+      "summary_oneline": "AnthropicがAgent SkillsをAgentic AI Foundationに寄贈",
+      "tags": [
+        "skills",
+        "agent-skills",
+        "oss"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1136590548",
+      "source": "github",
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "score": 78,
+      "summary_oneline": "Claude Code等向けのエージェントハーネス最適化システム(スキル・記憶・セキュリティ)",
+      "tags": [
+        "claude-code",
+        "skills",
+        "github"
+      ],
+      "published_at": "2026-12-30T16:17:01Z"
+    },
+    {
+      "id": "gh-trending-obra-superpowers",
+      "source": "github",
+      "title": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "score": 77,
+      "summary_oneline": "エージェント向けスキルフレームワークと開発方法論 obra/superpowers",
+      "tags": [
+        "skills",
+        "claude-code",
+        "github"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-trending-mattpocock-skills",
+      "source": "github",
+      "title": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "score": 75,
+      "summary_oneline": "Matt Pocockのエンジニア向けスキル集(.agentsディレクトリ由来)",
+      "tags": [
+        "skills",
+        "claude-code",
+        "github"
+      ],
+      "published_at": null
+    },
+    {
+      "id": "gh-topic-1200597263",
+      "source": "github",
+      "title": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "score": 74,
+      "summary_oneline": "コードベースを知識グラフ化するClaude Code向け/graphifyスキル",
+      "tags": [
+        "skills",
+        "claude-code",
+        "github"
+      ],
+      "published_at": "2026-12-30T18:31:34Z"
+    },
+    {
+      "id": "gh-topic-1183888342",
+      "source": "github",
+      "title": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "score": 70,
+      "summary_oneline": "Claude Code等のボット群を自前サブスクで動かすOrca(デスクトップ/モバイル対応)",
+      "tags": [
+        "claude-code",
+        "agents",
+        "github"
+      ],
+      "published_at": "2026-12-30T22:00:52Z"
     },
     {
       "id": "cc-release-493905807",
       "source": "anthropic",
       "title": "Claude Code v2.1.357",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
-      "score": 96,
-      "summary_oneline": "Claude Code v2.1.357 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 66,
+      "summary_oneline": "Claude Code v2.1.357: バグ修正と信頼性の改善",
       "tags": [
         "claude-code",
         "release"
@@ -29,12 +170,26 @@
       "published_at": "2026-12-23T03:05:04Z"
     },
     {
+      "id": "gh-topic-1106996539",
+      "source": "github",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "score": 66,
+      "summary_oneline": "UI/UX設計の知見を提供するAIスキル ui-ux-pro-max-skill",
+      "tags": [
+        "skills",
+        "design",
+        "github"
+      ],
+      "published_at": "2026-12-29T04:06:52Z"
+    },
+    {
       "id": "cc-release-493306597",
       "source": "anthropic",
       "title": "Claude Code v2.1.356",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
-      "score": 94,
-      "summary_oneline": "Claude Code v2.1.356 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 65,
+      "summary_oneline": "Claude Code v2.1.356: バグ修正と信頼性の改善",
       "tags": [
         "claude-code",
         "release"
@@ -46,8 +201,8 @@
       "source": "anthropic",
       "title": "Claude Code v2.1.355",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
-      "score": 93,
-      "summary_oneline": "Claude Code v2.1.355 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 64,
+      "summary_oneline": "Claude Code v2.1.355: バグ修正と信頼性の改善",
       "tags": [
         "claude-code",
         "release"
@@ -55,64 +210,26 @@
       "published_at": "2026-12-22T05:55:45Z"
     },
     {
-      "id": "cc-release-491613170",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.354",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "score": 92,
-      "summary_oneline": "Claude Code v2.1.354 のリリースノート。修正・改善を含む定期アップデート",
-      "tags": [
-        "claude-code",
-        "release"
-      ],
-      "published_at": "2026-12-21T19:35:06Z"
-    },
-    {
-      "id": "cc-release-488229910",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.353",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
-      "score": 90,
-      "summary_oneline": "Claude Code v2.1.353 のリリースノート。修正・改善を含む定期アップデート",
-      "tags": [
-        "claude-code",
-        "release"
-      ],
-      "published_at": "2026-12-18T20:34:55Z"
-    },
-    {
-      "id": "anthropic-donating-agent-skills-to-the-agentic-ai-foundation",
-      "source": "anthropic",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "score": 88,
-      "summary_oneline": "Agent SkillsをAgentic AI Foundationへ寄贈し、オープン標準化を進める発表",
+      "id": "gh-trending-coreyhaines31-marketingskills",
+      "source": "github",
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "score": 63,
+      "summary_oneline": "Claude Code向けマーケティングスキル集(CRO・SEO・コピー等)",
       "tags": [
         "skills",
-        "agent-skills"
+        "claude-code",
+        "github"
       ],
       "published_at": null
-    },
-    {
-      "id": "cc-release-486557951",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.352",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "score": 88,
-      "summary_oneline": "Claude Code v2.1.352 のリリースノート。修正・改善を含む定期アップデート",
-      "tags": [
-        "claude-code",
-        "release"
-      ],
-      "published_at": "2026-12-17T18:35:15Z"
     },
     {
       "id": "cc-release-485550228",
       "source": "anthropic",
       "title": "Claude Code v2.1.351",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
-      "score": 86,
-      "summary_oneline": "Claude Code v2.1.351 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 62,
+      "summary_oneline": "Claude Code v2.1.351: バグ修正と信頼性の改善",
       "tags": [
         "claude-code",
         "release"
@@ -124,8 +241,8 @@
       "source": "anthropic",
       "title": "Claude Code v2.1.350",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
-      "score": 84,
-      "summary_oneline": "Claude Code v2.1.350 のリリースノート。修正・改善を含む定期アップデート",
+      "score": 62,
+      "summary_oneline": "Claude Code v2.1.350: バグ修正と信頼性の改善",
       "tags": [
         "claude-code",
         "release"
@@ -133,149 +250,19 @@
       "published_at": "2026-12-16T19:45:09Z"
     },
     {
-      "id": "cc-release-484975428",
-      "source": "anthropic",
-      "title": "Claude Code v2.1.349",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
-      "score": 82,
-      "summary_oneline": "Claude Code v2.1.349 のリリースノート。修正・改善を含む定期アップデート",
-      "tags": [
-        "claude-code",
-        "release"
-      ],
-      "published_at": "2026-12-16T18:15:07Z"
-    },
-    {
-      "id": "gh-topic-1136590548",
-      "source": "github",
-      "title": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "score": 82,
-      "summary_oneline": "Claude Code等向けのスキル・メモリ・セキュリティ最適化ハーネス集",
-      "tags": [
-        "claude-code",
-        "skills"
-      ],
-      "published_at": "2026-12-29T00:17:44Z"
-    },
-    {
-      "id": "gh-trending-mattpocock-skills",
-      "source": "github",
-      "title": "mattpocock/skills",
-      "url": "https://github.com/mattpocock/skills",
-      "score": 80,
-      "summary_oneline": "Matt Pocock公開のエージェント向けスキル集。Claude Code用スキルの実践例",
-      "tags": [
-        "skills",
-        "claude-code"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-topic-1200597263",
-      "source": "github",
-      "title": "Graphify-Labs/graphify",
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "score": 68,
-      "summary_oneline": "コードベースをグラフ化しAIエージェントの理解を助けるOSSツール",
-      "tags": [
-        "agent",
-        "claude-code"
-      ],
-      "published_at": "2026-12-29T20:47:18Z"
-    },
-    {
-      "id": "gh-topic-1106996539",
-      "source": "github",
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "score": 66,
-      "summary_oneline": "UI/UXデザイン支援のスキル集。Claude Code等のエージェントで利用可能",
-      "tags": [
-        "skills",
-        "claude-code"
-      ],
-      "published_at": "2026-12-29T04:06:52Z"
-    },
-    {
-      "id": "gh-topic-1183888342",
-      "source": "github",
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "score": 64,
-      "summary_oneline": "複数のコーディングエージェントを並行運用するためのツール",
-      "tags": [
-        "agent",
-        "claude-code"
-      ],
-      "published_at": "2026-12-29T21:59:15Z"
-    },
-    {
-      "id": "anthropic-anthropic-files-s-1-with-the-sec-for-proposed-initial-public",
-      "source": "anthropic",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "score": 62,
-      "summary_oneline": "AnthropicがIPOに向けSEC提出のS-1を公開した発表",
-      "tags": [
-        "anthropic",
-        "news"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-panniantong-agent-reach",
-      "source": "github",
-      "title": "Panniantong/Agent-Reach",
-      "url": "https://github.com/Panniantong/Agent-Reach",
-      "score": 62,
-      "summary_oneline": "AIエージェントにインターネット上の情報へのアクセス手段を与えるツール",
-      "tags": [
-        "agent",
-        "web"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "gh-trending-nousresearch-hermes-agent",
-      "source": "github",
-      "title": "NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "score": 62,
-      "summary_oneline": "Nous ResearchによるオープンなAIエージェント実装",
-      "tags": [
-        "agent",
-        "oss"
-      ],
-      "published_at": null
-    },
-    {
-      "id": "anthropic-updating-claude-s-constitutionwe-ve-updated-claude-s-constit",
-      "source": "anthropic",
-      "title": "Updating Claude’s constitutionWe’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training C…",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "score": 60,
-      "summary_oneline": "Claudeの行動指針を定めたConstitutionの更新内容",
-      "tags": [
-        "anthropic",
-        "claude"
-      ],
-      "published_at": null
-    }
-  ],
-  "extras": [
-    {
       "id": "gh-trending-pbakaus-impeccable",
       "source": "github",
       "title": "pbakaus/impeccable",
       "url": "https://github.com/pbakaus/impeccable",
-      "score": 60,
-      "summary_oneline": "エージェントのフロントエンド設計品質を高めるスキル/コマンド集",
+      "score": 62,
+      "summary_oneline": "コーディングエージェント向けのデザイン語彙・レビュー用スキル impeccable",
       "tags": [
         "skills",
-        "design"
+        "design",
+        "github"
       ],
       "published_at": null
     }
-  ]
+  ],
+  "extras": []
 }
